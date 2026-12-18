@@ -1,0 +1,9 @@
+<style>
+  #pmg-l6016-660 { display:block; min-height:640px; width:100%; margin-bottom:32px; }
+</style>
+<div id="pmg-l6016-660" class="pmg-host" data-js="prepmis-gantt-widget.js" data-page-id="" data-file="Planning_PREPMIS_L6016_660" data-title="PREPMIS planning" data-subtitle="L6016 · 660" data-client-column="J" data-zoom="fit" data-motion="auto">
+  <div class="pmg-diag" style="padding:12px 14px;border:1px solid #c62828;color:#8f1d15;font:13px sans-serif">
+    Loading the planning L6016 · 660... If this message stays: press F12, open Console and send the error.
+  </div>
+</div>
+<img src="data:,x" alt="" style="display:none" onerror="(function(){var root=document.getElementById('pmg-l6016-660');if(!root)return;if(root.getAttribute('data-booted'))return;root.setAttribute('data-booted','1');if(window.PMG_mount){window.PMG_mount();return}var meta=function(n){var e=document.querySelector('meta[name='+n+']');return e?e.getAttribute('content'):''};var ctx=meta('ajs-context-path')||'';var pid=root.getAttribute('data-page-id')||meta('ajs-page-id');var url=ctx+'/download/attachments/'+pid+'/'+root.getAttribute('data-js')+'?t='+Date.now();var diag=root.querySelector('.pmg-diag');fetch(url,{credentials:'same-origin',cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status+' on '+url);return r.text()}).then(function(code){var s=document.createElement('script');s.text=code;document.head.appendChild(s)}).catch(function(e){if(diag)diag.textContent='Widget not loaded: '+e.message})})()">
